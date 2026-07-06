@@ -1,0 +1,29 @@
+# Core dependencies
+fastapi>=0.100.0
+uvicorn>=0.20.0
+python-multipart>=0.0.6
+starlette>=0.27.0
+
+# Image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.0.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+scikit-learn>=1.2.0
+
+# EXIF / metadata
+pyexiv2>=2.7.0
+exifread>=2.3.0
+
+# Coordinate transformation
+pyproj>=3.5.0
+
+# Excel parsing
+openpyxl>=3.1.0
+
+# HTTP requests
+requests>=2.28.0
+
+# Geometry operations
+shapely>=2.0.0
